@@ -1,7 +1,7 @@
 {
   "timezone": "Europe/Athens",
-  "checked": "2026-11-30",
-  "coverageThrough": "2026-12-06",
+  "checked": "2026-12-01",
+  "coverageThrough": "2026-12-07",
   "replacesCompetitions": [
     "Premier League",
     "Bundesliga",
@@ -43,10 +43,10 @@
       "time": "22:00",
       "start": "2026-12-01T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
-      "priority": 2,
-      "featured": false
+      "priority": 0,
+      "featured": true
     },
     {
       "id": "greek-cup-2026-12-02-olympiacos-vs-panathinaikos",
@@ -57,7 +57,7 @@
       "time": "19:00",
       "start": "2026-12-02T19:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-29",
+      "verified": "2026-12-01",
       "source": "https://www.pao.gr/en/the-matches/fixtures/",
       "priority": 2,
       "featured": false
@@ -71,10 +71,10 @@
       "time": "21:30",
       "start": "2026-12-02T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 0,
-      "featured": true
+      "featured": false
     },
     {
       "id": "premier-league-2026-12-02-manchester-city-vs-leeds-united",
@@ -85,10 +85,10 @@
       "time": "21:30",
       "start": "2026-12-02T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 0,
-      "featured": true
+      "featured": false
     },
     {
       "id": "premier-league-2026-12-02-chelsea-vs-crystal-palace",
@@ -99,7 +99,7 @@
       "time": "21:30",
       "start": "2026-12-02T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -113,7 +113,7 @@
       "time": "21:30",
       "start": "2026-12-02T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -127,10 +127,10 @@
       "time": "22:15",
       "start": "2026-12-02T22:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 0,
-      "featured": true
+      "featured": false
     },
     {
       "id": "premier-league-2026-12-02-aston-villa-vs-everton",
@@ -141,7 +141,7 @@
       "time": "22:15",
       "start": "2026-12-02T22:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -155,7 +155,7 @@
       "time": "22:15",
       "start": "2026-12-02T22:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -169,7 +169,7 @@
       "time": "22:15",
       "start": "2026-12-02T22:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -183,7 +183,7 @@
       "time": "22:00",
       "start": "2026-12-03T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -197,7 +197,7 @@
       "time": "14:30",
       "start": "2026-12-05T14:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -211,7 +211,7 @@
       "time": "17:00",
       "start": "2026-12-05T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -225,7 +225,7 @@
       "time": "17:00",
       "start": "2026-12-05T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -239,7 +239,7 @@
       "time": "17:00",
       "start": "2026-12-05T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -253,7 +253,7 @@
       "time": "17:00",
       "start": "2026-12-05T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -267,7 +267,7 @@
       "time": "19:30",
       "start": "2026-12-05T19:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -295,7 +295,7 @@
       "time": "22:00",
       "start": "2026-12-05T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
       "priority": 2,
       "featured": false
@@ -309,7 +309,7 @@
       "time": "16:00",
       "start": "2026-12-06T16:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4743152",
       "priority": 2,
       "featured": false
@@ -323,8 +323,22 @@
       "time": "16:00",
       "start": "2026-12-06T16:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4743152",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "greek-super-league-2026-12-06-panathinaikos-vs-aris",
+      "title": "Panathinaikos vs Aris",
+      "competition": "Greek Super League",
+      "sport": "Football",
+      "date": "2026-12-06",
+      "time": "17:30",
+      "start": "2026-12-06T17:30:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-01",
+      "source": "https://www.pao.gr/the-matches/fixtures/",
       "priority": 2,
       "featured": false
     },
@@ -337,7 +351,7 @@
       "time": "18:30",
       "start": "2026-12-06T18:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "source": "https://www.premierleague.com/en/news/4743152",
       "priority": 2,
       "featured": false
