@@ -218,6 +218,7 @@ function RootShell({ children }: { children: ReactNode }) {
       <body>
         {children}
         <Scripts />
+        <script src="/lg-teller.js" defer />
       </body>
     </html>
   );
