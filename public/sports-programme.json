@@ -1323,6 +1323,20 @@
       "featured": false
     },
     {
+      "id": "ufc-335-2026-12-13-oliveira-vs-lopes",
+      "title": "UFC 335: Oliveira vs Lopes - Main card",
+      "competition": "UFC",
+      "sport": "MMA",
+      "date": "2026-12-13",
+      "time": "04:00",
+      "start": "2026-12-13T04:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-06",
+      "source": "https://www.ufc.com/event/ufc-335?page=1",
+      "priority": 1,
+      "featured": false
+    },
+    {
       "id": "premier-league-2026-12-13-arsenal-vs-bournemouth",
       "title": "Arsenal vs Bournemouth",
       "competition": "Premier League",
