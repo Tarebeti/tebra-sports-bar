@@ -1321,6 +1321,20 @@
       "source": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/",
       "priority": 2,
       "featured": false
+    },
+    {
+      "id": "efl-cup-2026-12-16-crystal-palace-vs-sunderland",
+      "title": "Crystal Palace vs Sunderland",
+      "competition": "EFL Cup",
+      "sport": "Football",
+      "date": "2026-12-16",
+      "time": "21:30",
+      "start": "2026-12-16T21:30:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-10",
+      "source": "https://www.cpfc.co.uk/match/2699433/men/league-cup/2026-27/crystal-palace-vs-sunderland-2026-12-16/",
+      "priority": 2,
+      "featured": false
     }
   ],
   "verificationTimezone": "UTC"
