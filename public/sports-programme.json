@@ -1,7 +1,7 @@
 {
   "timezone": "Europe/Athens",
-  "checked": "2026-12-09",
-  "coverageThrough": "2026-12-15",
+  "checked": "2026-12-10",
+  "coverageThrough": "2026-12-16",
   "replacesCompetitions": [
     "Premier League",
     "Bundesliga",
@@ -35,158 +35,46 @@
   ],
   "events": [
     {
-      "id": "champions-league-2026-12-09-arsenal-vs-real-madrid",
-      "title": "Arsenal vs Real Madrid",
-      "competition": "Champions League",
+      "id": "europa-league-2026-12-10-celje-vs-olympiacos",
+      "title": "Celje vs Olympiacos",
+      "competition": "Europa League",
       "sport": "Football",
-      "date": "2026-12-09",
-      "time": "22:00",
-      "start": "2026-12-09T22:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-08",
-      "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-uefa-champions-league-all-the-league-phase-fixtures-a/",
-      "priority": 0,
-      "featured": true
-    },
-    {
-      "id": "champions-league-2026-12-09-borussia-dortmund-vs-inter",
-      "title": "Borussia Dortmund vs Inter",
-      "competition": "Champions League",
-      "sport": "Football",
-      "date": "2026-12-09",
-      "time": "22:00",
-      "start": "2026-12-09T22:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-08",
-      "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-uefa-champions-league-all-the-league-phase-fixtures-a/",
-      "priority": 0,
-      "featured": true
-    },
-    {
-      "id": "champions-league-2026-12-09-liverpool-vs-porto",
-      "title": "Liverpool vs Porto",
-      "competition": "Champions League",
-      "sport": "Football",
-      "date": "2026-12-09",
-      "time": "22:00",
-      "start": "2026-12-09T22:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-08",
-      "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-uefa-champions-league-all-the-league-phase-fixtures-a/",
-      "priority": 0,
-      "featured": true
-    },
-    {
-      "id": "next-gen-atp-finals-2026-12-09-next-gen-atp-finals-round-robin-afternoon-session",
-      "title": "Next Gen ATP Finals - Round robin - Afternoon session",
-      "competition": "Next Gen ATP Finals",
-      "sport": "Tennis",
-      "date": "2026-12-09",
-      "time": "15:00",
-      "start": "2026-12-09T15:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-08",
-      "source": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-history-draw-schedule",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "champions-league-2026-12-09-real-betis-vs-como",
-      "title": "Real Betis vs Como",
-      "competition": "Champions League",
-      "sport": "Football",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "time": "19:45",
-      "start": "2026-12-09T19:45:00+02:00",
+      "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-08",
-      "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-uefa-champions-league-all-the-league-phase-fixtures-a/",
-      "priority": 2,
-      "featured": false
+      "verified": "2026-12-10",
+      "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
+      "priority": 0,
+      "featured": true
     },
     {
-      "id": "champions-league-2026-12-09-slovan-bratislava-vs-shakhtar-donetsk",
-      "title": "Slovan Bratislava vs Shakhtar Donetsk",
-      "competition": "Champions League",
+      "id": "europa-league-2026-12-10-jagiellonia-vs-crystal-palace",
+      "title": "Jagiellonia vs Crystal Palace",
+      "competition": "Europa League",
       "sport": "Football",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "time": "19:45",
-      "start": "2026-12-09T19:45:00+02:00",
+      "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-08",
-      "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-uefa-champions-league-all-the-league-phase-fixtures-a/",
-      "priority": 2,
-      "featured": false
+      "verified": "2026-12-10",
+      "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
+      "priority": 0,
+      "featured": true
     },
     {
-      "id": "next-gen-atp-finals-2026-12-09-next-gen-atp-finals-round-robin-evening-session",
-      "title": "Next Gen ATP Finals - Round robin - Evening session",
-      "competition": "Next Gen ATP Finals",
-      "sport": "Tennis",
-      "date": "2026-12-09",
-      "time": "20:30",
-      "start": "2026-12-09T20:30:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-08",
-      "source": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-history-draw-schedule",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "champions-league-2026-12-09-lask-vs-fenerbah-e",
-      "title": "LASK vs Fenerbahçe",
-      "competition": "Champions League",
+      "id": "conference-league-2026-12-10-brighton-vs-monaco",
+      "title": "Brighton vs Monaco",
+      "competition": "Conference League",
       "sport": "Football",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "time": "22:00",
-      "start": "2026-12-09T22:00:00+02:00",
+      "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-08",
-      "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-uefa-champions-league-all-the-league-phase-fixtures-a/",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "champions-league-2026-12-09-lens-vs-bod-glimt",
-      "title": "Lens vs Bodø/Glimt",
-      "competition": "Champions League",
-      "sport": "Football",
-      "date": "2026-12-09",
-      "time": "22:00",
-      "start": "2026-12-09T22:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-08",
-      "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-uefa-champions-league-all-the-league-phase-fixtures-a/",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "champions-league-2026-12-09-psv-eindhoven-vs-atl-tico-de-madrid",
-      "title": "PSV Eindhoven vs Atlético de Madrid",
-      "competition": "Champions League",
-      "sport": "Football",
-      "date": "2026-12-09",
-      "time": "22:00",
-      "start": "2026-12-09T22:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-08",
-      "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-uefa-champions-league-all-the-league-phase-fixtures-a/",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "champions-league-2026-12-09-stuttgart-vs-lille",
-      "title": "Stuttgart vs Lille",
-      "competition": "Champions League",
-      "sport": "Football",
-      "date": "2026-12-09",
-      "time": "22:00",
-      "start": "2026-12-09T22:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-08",
-      "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-uefa-champions-league-all-the-league-phase-fixtures-a/",
-      "priority": 2,
-      "featured": false
+      "verified": "2026-12-10",
+      "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
+      "priority": 0,
+      "featured": true
     },
     {
       "id": "next-gen-atp-finals-2026-12-10-next-gen-atp-finals-round-robin-afternoon-session",
@@ -197,7 +85,7 @@
       "time": "15:00",
       "start": "2026-12-10T15:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-08",
+      "verified": "2026-12-10",
       "source": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-history-draw-schedule",
       "priority": 2,
       "featured": false
@@ -211,7 +99,7 @@
       "time": "17:30",
       "start": "2026-12-10T17:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -225,7 +113,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -239,7 +127,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -253,7 +141,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -267,7 +155,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -281,7 +169,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -295,7 +183,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -309,7 +197,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -323,7 +211,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -337,7 +225,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -351,7 +239,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -365,7 +253,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -379,21 +267,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
-      "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "europa-league-2026-12-10-celje-vs-olympiacos",
-      "title": "Celje vs Olympiacos",
-      "competition": "Europa League",
-      "sport": "Football",
-      "date": "2026-12-10",
-      "time": "19:45",
-      "start": "2026-12-10T19:45:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -407,21 +281,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
-      "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "europa-league-2026-12-10-jagiellonia-vs-crystal-palace",
-      "title": "Jagiellonia vs Crystal Palace",
-      "competition": "Europa League",
-      "sport": "Football",
-      "date": "2026-12-10",
-      "time": "19:45",
-      "start": "2026-12-10T19:45:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -435,7 +295,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -449,7 +309,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -463,7 +323,7 @@
       "time": "19:45",
       "start": "2026-12-10T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -477,7 +337,7 @@
       "time": "20:30",
       "start": "2026-12-10T20:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-08",
+      "verified": "2026-12-10",
       "source": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-history-draw-schedule",
       "priority": 2,
       "featured": false
@@ -491,21 +351,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
-      "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "conference-league-2026-12-10-brighton-vs-monaco",
-      "title": "Brighton vs Monaco",
-      "competition": "Conference League",
-      "sport": "Football",
-      "date": "2026-12-10",
-      "time": "22:00",
-      "start": "2026-12-10T22:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -519,7 +365,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -533,7 +379,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -547,7 +393,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -561,7 +407,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -575,7 +421,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -589,7 +435,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--202627-conference-league-all-the-league-phase-fixtures/",
       "priority": 2,
       "featured": false
@@ -603,7 +449,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -617,7 +463,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -631,7 +477,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -645,7 +491,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -659,7 +505,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -673,7 +519,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -687,7 +533,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -701,7 +547,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -715,7 +561,7 @@
       "time": "22:00",
       "start": "2026-12-10T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/",
       "priority": 2,
       "featured": false
@@ -729,7 +575,7 @@
       "time": "05:00",
       "start": "2026-12-11T05:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.nba.com/warriors/game/0022601223-nuggets-vs-warriors-san-francisco-ca-12-10-2026",
       "priority": 2,
       "featured": false
@@ -743,7 +589,7 @@
       "time": "05:00",
       "start": "2026-12-11T05:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.nba.com/lakers/game/0022601224-jazz-vs-lakers-los-angeles-ca-12-10-2026",
       "priority": 2,
       "featured": false
@@ -757,7 +603,7 @@
       "time": "15:00",
       "start": "2026-12-11T15:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-08",
+      "verified": "2026-12-10",
       "source": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-history-draw-schedule",
       "priority": 2,
       "featured": false
@@ -771,7 +617,7 @@
       "time": "20:30",
       "start": "2026-12-11T20:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-08",
+      "verified": "2026-12-10",
       "source": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-history-draw-schedule",
       "priority": 2,
       "featured": false
@@ -785,7 +631,7 @@
       "time": "21:15",
       "start": "2026-12-11T21:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-05",
+      "verified": "2026-12-10",
       "source": "https://www.olympiacosbc.gr/el/agones/europe/programma.html",
       "priority": 2,
       "featured": false
@@ -939,7 +785,7 @@
       "time": "17:00",
       "start": "2026-12-12T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.premierleague.com/en/news/4743152",
       "priority": 2,
       "featured": false
@@ -953,7 +799,7 @@
       "time": "17:00",
       "start": "2026-12-12T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.premierleague.com/en/news/4743152",
       "priority": 2,
       "featured": false
@@ -967,7 +813,7 @@
       "time": "17:00",
       "start": "2026-12-12T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.premierleague.com/en/news/4743152",
       "priority": 2,
       "featured": false
@@ -1037,7 +883,7 @@
       "time": "19:30",
       "start": "2026-12-12T19:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.premierleague.com/en/news/4743152",
       "priority": 2,
       "featured": false
@@ -1051,7 +897,7 @@
       "time": "20:00",
       "start": "2026-12-12T20:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-08",
+      "verified": "2026-12-10",
       "source": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-history-draw-schedule",
       "priority": 2,
       "featured": false
@@ -1065,7 +911,7 @@
       "time": "21:30",
       "start": "2026-12-12T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-08",
+      "verified": "2026-12-10",
       "source": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-history-draw-schedule",
       "priority": 2,
       "featured": false
@@ -1149,7 +995,7 @@
       "time": "04:00",
       "start": "2026-12-13T04:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.ufc.com/news/how-watch-and-stream-ufc",
       "priority": 2,
       "featured": false
@@ -1191,7 +1037,7 @@
       "time": "16:00",
       "start": "2026-12-13T16:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.premierleague.com/en/news/4743152",
       "priority": 2,
       "featured": false
@@ -1205,7 +1051,7 @@
       "time": "16:00",
       "start": "2026-12-13T16:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.premierleague.com/en/news/4743152",
       "priority": 2,
       "featured": false
@@ -1219,7 +1065,7 @@
       "time": "16:00",
       "start": "2026-12-13T16:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.premierleague.com/en/news/4743152",
       "priority": 2,
       "featured": false
@@ -1247,7 +1093,7 @@
       "time": "17:00",
       "start": "2026-12-13T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.olympiacos.org/",
       "priority": 2,
       "featured": false
@@ -1303,7 +1149,7 @@
       "time": "18:30",
       "start": "2026-12-13T18:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.premierleague.com/en/news/4743152",
       "priority": 2,
       "featured": false
@@ -1317,7 +1163,7 @@
       "time": "19:00",
       "start": "2026-12-13T19:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.volosfc.com/",
       "priority": 2,
       "featured": false
@@ -1331,7 +1177,7 @@
       "time": "19:30",
       "start": "2026-12-13T19:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-07",
+      "verified": "2026-12-10",
       "source": "https://www.pao.gr/the-matches/fixtures/",
       "priority": 2,
       "featured": false
@@ -1373,7 +1219,7 @@
       "time": "21:00",
       "start": "2026-12-13T21:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-08",
+      "verified": "2026-12-10",
       "source": "https://www.nextgenatpfinals.com/en/news/next-gen-atp-finals-2026-history-draw-schedule",
       "priority": 2,
       "featured": false
@@ -1387,7 +1233,7 @@
       "time": "21:00",
       "start": "2026-12-13T21:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.premierleague.com/en/news/4743152",
       "priority": 2,
       "featured": false
@@ -1443,8 +1289,22 @@
       "time": "22:00",
       "start": "2026-12-14T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-09",
+      "verified": "2026-12-10",
       "source": "https://www.premierleague.com/en/news/4743152",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "euroleague-2026-12-15-paris-vs-olympiacos",
+      "title": "Paris Basketball vs Olympiacos",
+      "competition": "EuroLeague",
+      "sport": "Basketball",
+      "date": "2026-12-15",
+      "time": "21:45",
+      "start": "2026-12-15T21:45:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-10",
+      "source": "https://www.olympiacosbc.gr/el/agones/europe/programma.html",
       "priority": 2,
       "featured": false
     },
