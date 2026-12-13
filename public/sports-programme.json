@@ -371,6 +371,20 @@
       "featured": false
     },
     {
+      "id": "efl-cup-2026-12-16-liverpool-vs-bournemouth",
+      "title": "Liverpool vs Bournemouth",
+      "competition": "EFL Cup",
+      "sport": "Football",
+      "date": "2026-12-16",
+      "time": "22:00",
+      "start": "2026-12-16T22:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-13",
+      "source": "https://www.liverpoolfc.com/news/liverpool-bournemouth-carabao-cup-quarter-final-fixture-details",
+      "priority": 2,
+      "featured": false
+    },
+    {
       "id": "conference-league-2026-12-17-ajax-vs-getafe",
       "title": "Ajax vs Getafe",
       "competition": "Conference League",
