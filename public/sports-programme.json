@@ -1,7 +1,7 @@
 {
   "timezone": "Europe/Athens",
   "checked": "2026-12-16",
-  "coverageThrough": "2026-12-21",
+  "coverageThrough": "2026-12-22",
   "replacesCompetitions": [
     "Premier League",
     "Bundesliga",
@@ -479,6 +479,20 @@
       "screening": "unconfirmed",
       "verified": "2026-12-16",
       "source": "https://www.premierleague.com/en/news/4743152",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "nba-2026-12-22-charlotte-hornets-vs-philadelphia-76ers",
+      "title": "Charlotte Hornets vs Philadelphia 76ers",
+      "competition": "NBA",
+      "sport": "Basketball",
+      "date": "2026-12-22",
+      "time": "02:00",
+      "start": "2026-12-22T02:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-16",
+      "source": "https://www.nba.com/schedule/full-schedule",
       "priority": 2,
       "featured": false
     }
