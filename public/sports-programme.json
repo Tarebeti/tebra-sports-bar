@@ -1,7 +1,7 @@
 {
   "timezone": "Europe/Athens",
-  "checked": "2026-12-21",
-  "coverageThrough": "2026-12-27",
+  "checked": "2026-12-22",
+  "coverageThrough": "2026-12-28",
   "replacesCompetitions": [
     "Premier League",
     "Bundesliga",
@@ -35,48 +35,6 @@
   ],
   "events": [
     {
-      "id": "premier-league-2026-12-21-chelsea-vs-aston-villa",
-      "title": "Chelsea vs Aston Villa",
-      "competition": "Premier League",
-      "sport": "Football",
-      "date": "2026-12-21",
-      "time": "22:00",
-      "start": "2026-12-21T22:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-21",
-      "source": "https://www.premierleague.com/en/news/4675097",
-      "priority": 0,
-      "featured": true
-    },
-    {
-      "id": "la-liga-2026-12-21-athletic-club-vs-real-betis",
-      "title": "Athletic Club vs Real Betis",
-      "competition": "La Liga",
-      "sport": "Football",
-      "date": "2026-12-21",
-      "time": "22:00",
-      "start": "2026-12-21T22:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-21",
-      "source": "https://www.laliga.com/noticias/horarios-de-la-decimoseptima-jornada-de-laliga-ea-sports-2026-27",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "nba-2026-12-22-charlotte-hornets-vs-philadelphia-76ers",
-      "title": "Charlotte Hornets vs Philadelphia 76ers",
-      "competition": "NBA",
-      "sport": "Basketball",
-      "date": "2026-12-22",
-      "time": "02:00",
-      "start": "2026-12-22T02:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-16",
-      "source": "https://www.nba.com/schedule/full-schedule",
-      "priority": 2,
-      "featured": false
-    },
-    {
       "id": "euroleague-2026-12-22-bayern-munich-vs-olympiacos",
       "title": "Bayern Munich vs Olympiacos",
       "competition": "EuroLeague",
@@ -87,8 +45,8 @@
       "screening": "unconfirmed",
       "verified": "2026-12-21",
       "source": "https://www.olympiacosbc.gr/en/games/euroleague/schedule/2026.html",
-      "priority": 2,
-      "featured": false
+      "priority": 0,
+      "featured": true
     },
     {
       "id": "greek-cup-2026-12-23-aris-vs-niki-volos",
@@ -141,7 +99,7 @@
       "time": "18:00",
       "start": "2026-12-23T18:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "source": "https://www.paobc.gr/schedule/page/2/?game-event=euroleague",
       "priority": 2,
       "featured": false
@@ -169,7 +127,7 @@
       "time": "20:00",
       "start": "2026-12-23T20:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "source": "https://www.olympiacos.org/vathmologies/super-league/",
       "priority": 2,
       "featured": true
@@ -267,7 +225,7 @@
       "time": "14:30",
       "start": "2026-12-26T14:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -281,7 +239,7 @@
       "time": "17:00",
       "start": "2026-12-26T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -295,7 +253,7 @@
       "time": "17:00",
       "start": "2026-12-26T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -309,7 +267,7 @@
       "time": "17:00",
       "start": "2026-12-26T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -323,7 +281,7 @@
       "time": "17:00",
       "start": "2026-12-26T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -337,7 +295,7 @@
       "time": "19:30",
       "start": "2026-12-26T19:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -351,7 +309,7 @@
       "time": "22:00",
       "start": "2026-12-26T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -365,7 +323,7 @@
       "time": "16:00",
       "start": "2026-12-27T16:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -379,7 +337,7 @@
       "time": "18:30",
       "start": "2026-12-27T18:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -393,8 +351,50 @@
       "time": "21:00",
       "start": "2026-12-27T21:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-21",
+      "verified": "2026-12-22",
       "source": "https://www.premierleague.com/en/news/4675097",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "nba-2026-12-27-houston-rockets-vs-oklahoma-city-thunder",
+      "title": "Houston Rockets vs Oklahoma City Thunder",
+      "competition": "NBA",
+      "sport": "Basketball",
+      "date": "2026-12-27",
+      "time": "22:30",
+      "start": "2026-12-27T22:30:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-22",
+      "source": "https://cdn.nba.com/manage/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date-1.pdf#page=9",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "nba-2026-12-28-orlando-magic-vs-milwaukee-bucks",
+      "title": "Orlando Magic vs Milwaukee Bucks",
+      "competition": "NBA",
+      "sport": "Basketball",
+      "date": "2026-12-28",
+      "time": "01:00",
+      "start": "2026-12-28T01:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-22",
+      "source": "https://cdn.nba.com/manage/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date-1.pdf#page=9",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "nba-2026-12-28-los-angeles-lakers-vs-memphis-grizzlies",
+      "title": "Los Angeles Lakers vs Memphis Grizzlies",
+      "competition": "NBA",
+      "sport": "Basketball",
+      "date": "2026-12-28",
+      "time": "04:00",
+      "start": "2026-12-28T04:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-22",
+      "source": "https://cdn.nba.com/manage/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date-1.pdf#page=9",
       "priority": 2,
       "featured": false
     }
