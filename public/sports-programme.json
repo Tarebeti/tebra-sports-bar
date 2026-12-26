@@ -1,7 +1,7 @@
 {
   "timezone": "Europe/Athens",
-  "checked": "2026-12-24",
-  "coverageThrough": "2026-12-30",
+  "checked": "2026-12-26",
+  "coverageThrough": "2027-01-01",
   "replacesCompetitions": [
     "Premier League",
     "Bundesliga",
@@ -31,65 +31,10 @@
     "UEFA Nations League",
     "Greek Basketball League",
     "Nitto ATP Finals",
-    "Davis Cup"
+    "Davis Cup",
+    "United Cup"
   ],
   "events": [
-    {
-      "id": "nba-2026-12-25-san-antonio-spurs-vs-new-york-knicks",
-      "title": "San Antonio Spurs vs New York Knicks",
-      "competition": "NBA",
-      "sport": "Basketball",
-      "date": "2026-12-25",
-      "time": "19:00",
-      "start": "2026-12-25T19:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-21",
-      "source": "https://www.nba.com/christmas/schedule",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "nba-2026-12-25-miami-heat-vs-boston-celtics",
-      "title": "Miami Heat vs Boston Celtics",
-      "competition": "NBA",
-      "sport": "Basketball",
-      "date": "2026-12-25",
-      "time": "21:30",
-      "start": "2026-12-25T21:30:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-21",
-      "source": "https://www.nba.com/christmas/schedule",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "nba-2026-12-26-philadelphia-76ers-vs-los-angeles-lakers",
-      "title": "Philadelphia 76ers vs Los Angeles Lakers",
-      "competition": "NBA",
-      "sport": "Basketball",
-      "date": "2026-12-26",
-      "time": "00:00",
-      "start": "2026-12-26T00:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-21",
-      "source": "https://www.nba.com/christmas/schedule",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "nba-2026-12-26-oklahoma-city-thunder-vs-minnesota-timberwolves",
-      "title": "Oklahoma City Thunder vs Minnesota Timberwolves",
-      "competition": "NBA",
-      "sport": "Basketball",
-      "date": "2026-12-26",
-      "time": "03:00",
-      "start": "2026-12-26T03:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-21",
-      "source": "https://www.nba.com/christmas/schedule",
-      "priority": 2,
-      "featured": false
-    },
     {
       "id": "nba-2026-12-26-denver-nuggets-vs-golden-state-warriors",
       "title": "Denver Nuggets vs Golden State Warriors",
@@ -141,7 +86,7 @@
       "time": "14:30",
       "start": "2026-12-26T14:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -197,7 +142,7 @@
       "time": "17:00",
       "start": "2026-12-26T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -211,7 +156,7 @@
       "time": "17:00",
       "start": "2026-12-26T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -225,7 +170,7 @@
       "time": "17:00",
       "start": "2026-12-26T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -239,7 +184,7 @@
       "time": "17:00",
       "start": "2026-12-26T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -253,9 +198,9 @@
       "time": "19:30",
       "start": "2026-12-26T19:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4675097",
-      "priority": 1,
+      "priority": 0,
       "featured": true
     },
     {
@@ -267,9 +212,9 @@
       "time": "22:00",
       "start": "2026-12-26T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4675097",
-      "priority": 1,
+      "priority": 0,
       "featured": true
     },
     {
@@ -281,7 +226,7 @@
       "time": "16:00",
       "start": "2026-12-27T16:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -309,7 +254,7 @@
       "time": "18:30",
       "start": "2026-12-27T18:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 1,
       "featured": true
@@ -323,7 +268,7 @@
       "time": "21:00",
       "start": "2026-12-27T21:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4675097",
       "priority": 2,
       "featured": false
@@ -407,7 +352,7 @@
       "time": "21:30",
       "start": "2026-12-29T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -421,7 +366,7 @@
       "time": "21:30",
       "start": "2026-12-29T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -449,7 +394,7 @@
       "time": "22:15",
       "start": "2026-12-29T22:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -477,7 +422,7 @@
       "time": "21:30",
       "start": "2026-12-30T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
       "featured": false
@@ -491,7 +436,7 @@
       "time": "21:30",
       "start": "2026-12-30T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -505,7 +450,7 @@
       "time": "21:30",
       "start": "2026-12-30T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -519,7 +464,7 @@
       "time": "21:30",
       "start": "2026-12-30T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -533,7 +478,7 @@
       "time": "21:30",
       "start": "2026-12-30T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -547,7 +492,7 @@
       "time": "22:15",
       "start": "2026-12-30T22:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
       "featured": false
@@ -561,7 +506,49 @@
       "time": "22:15",
       "start": "2026-12-30T22:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
+      "source": "https://www.premierleague.com/en/news/4713230",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "united-cup-2027-01-01-croatia-vs-kazakhstan",
+      "title": "Croatia vs Kazakhstan",
+      "competition": "United Cup",
+      "sport": "Tennis",
+      "date": "2027-01-01",
+      "time": "04:00",
+      "start": "2027-01-01T04:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-26",
+      "source": "https://www.unitedcup.com/en/scores/schedule?day=1",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "united-cup-2027-01-01-poland-vs-switzerland",
+      "title": "Poland vs Switzerland",
+      "competition": "United Cup",
+      "sport": "Tennis",
+      "date": "2027-01-01",
+      "time": "11:00",
+      "start": "2027-01-01T11:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-26",
+      "source": "https://www.unitedcup.com/en/scores/schedule?day=1",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "premier-league-2027-01-01-leeds-united-vs-everton",
+      "title": "Leeds United vs Everton",
+      "competition": "Premier League",
+      "sport": "Football",
+      "date": "2027-01-01",
+      "time": "22:00",
+      "start": "2027-01-01T22:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-26",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
