@@ -1,7 +1,7 @@
 {
   "timezone": "Europe/Athens",
-  "checked": "2026-12-28",
-  "coverageThrough": "2027-01-03",
+  "checked": "2026-12-29",
+  "coverageThrough": "2027-01-04",
   "replacesCompetitions": [
     "Premier League",
     "Bundesliga",
@@ -36,6 +36,34 @@
   ],
   "events": [
     {
+      "id": "premier-league-2026-12-29-hull-city-vs-leeds-united",
+      "title": "Hull City vs Leeds United",
+      "competition": "Premier League",
+      "sport": "Football",
+      "date": "2026-12-29",
+      "time": "21:30",
+      "start": "2026-12-29T21:30:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://www.premierleague.com/en/news/4713230",
+      "priority": 0,
+      "featured": true
+    },
+    {
+      "id": "premier-league-2026-12-29-tottenham-hotspur-vs-brighton",
+      "title": "Tottenham Hotspur vs Brighton",
+      "competition": "Premier League",
+      "sport": "Football",
+      "date": "2026-12-29",
+      "time": "21:30",
+      "start": "2026-12-29T21:30:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://www.premierleague.com/en/news/4713230",
+      "priority": 0,
+      "featured": true
+    },
+    {
       "id": "premier-league-2026-12-29-everton-vs-manchester-city",
       "title": "Everton vs Manchester City",
       "competition": "Premier League",
@@ -44,38 +72,10 @@
       "time": "22:15",
       "start": "2026-12-29T22:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
-      "priority": 1,
+      "priority": 0,
       "featured": true
-    },
-    {
-      "id": "nba-2026-12-29-toronto-raptors-vs-new-orleans-pelicans",
-      "title": "Toronto Raptors vs New Orleans Pelicans",
-      "competition": "NBA",
-      "sport": "Basketball",
-      "date": "2026-12-29",
-      "time": "02:30",
-      "start": "2026-12-29T02:30:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-28",
-      "source": "https://www.nba.com/game/0022600458",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "nba-2026-12-29-boston-celtics-vs-cleveland-cavaliers",
-      "title": "Boston Celtics vs Cleveland Cavaliers",
-      "competition": "NBA",
-      "sport": "Basketball",
-      "date": "2026-12-29",
-      "time": "03:00",
-      "start": "2026-12-29T03:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-28",
-      "source": "https://www.nba.com/game/cle-vs-bos-0022600459",
-      "priority": 2,
-      "featured": false
     },
     {
       "id": "euroleague-2026-12-29-fenerbahce-vs-panathinaikos",
@@ -86,7 +86,7 @@
       "time": "19:45",
       "start": "2026-12-29T19:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-27",
+      "verified": "2026-12-29",
       "source": "https://www.paobc.gr/en/schedule/page/2/",
       "priority": 2,
       "featured": false
@@ -102,34 +102,6 @@
       "screening": "unconfirmed",
       "verified": "2026-12-23",
       "source": "https://www.efl.com/news/2026/december/14/every-efl-game-live-across-sky-sports-over-the-festive-period/",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "premier-league-2026-12-29-hull-city-vs-leeds-united",
-      "title": "Hull City vs Leeds United",
-      "competition": "Premier League",
-      "sport": "Football",
-      "date": "2026-12-29",
-      "time": "21:30",
-      "start": "2026-12-29T21:30:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-28",
-      "source": "https://www.premierleague.com/en/news/4713230",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "premier-league-2026-12-29-tottenham-hotspur-vs-brighton",
-      "title": "Tottenham Hotspur vs Brighton",
-      "competition": "Premier League",
-      "sport": "Football",
-      "date": "2026-12-29",
-      "time": "21:30",
-      "start": "2026-12-29T21:30:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-28",
-      "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
     },
@@ -156,10 +128,10 @@
       "time": "21:30",
       "start": "2026-12-30T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
-      "featured": true
+      "featured": false
     },
     {
       "id": "premier-league-2026-12-30-aston-villa-vs-liverpool",
@@ -170,10 +142,10 @@
       "time": "22:15",
       "start": "2026-12-30T22:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
-      "featured": true
+      "featured": false
     },
     {
       "id": "euroleague-2026-12-30-asvel-villeurbanne-vs-olympiacos",
@@ -198,7 +170,7 @@
       "time": "21:30",
       "start": "2026-12-30T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -212,7 +184,7 @@
       "time": "21:30",
       "start": "2026-12-30T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -226,7 +198,7 @@
       "time": "21:30",
       "start": "2026-12-30T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -240,7 +212,7 @@
       "time": "21:30",
       "start": "2026-12-30T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -254,7 +226,7 @@
       "time": "22:15",
       "start": "2026-12-30T22:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -324,7 +296,7 @@
       "time": "22:00",
       "start": "2027-01-01T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -338,7 +310,7 @@
       "time": "14:30",
       "start": "2027-01-02T14:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
       "featured": false
@@ -352,7 +324,7 @@
       "time": "17:00",
       "start": "2027-01-02T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
       "featured": false
@@ -422,7 +394,7 @@
       "time": "13:30",
       "start": "2027-01-02T13:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-27",
+      "verified": "2026-12-29",
       "source": "https://images.legaseriea.it/image/private/fl_attachment/prd/uregsxswxv7ddacwghha.pdf#page=3",
       "priority": 2,
       "featured": false
@@ -436,7 +408,7 @@
       "time": "15:00",
       "start": "2027-01-02T15:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-27",
+      "verified": "2026-12-29",
       "source": "https://www.laliga.com/es-US/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27",
       "priority": 2,
       "featured": false
@@ -450,7 +422,7 @@
       "time": "16:00",
       "start": "2027-01-02T16:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-27",
+      "verified": "2026-12-29",
       "source": "https://images.legaseriea.it/image/private/fl_attachment/prd/uregsxswxv7ddacwghha.pdf#page=3",
       "priority": 2,
       "featured": false
@@ -464,7 +436,7 @@
       "time": "16:00",
       "start": "2027-01-02T16:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-27",
+      "verified": "2026-12-29",
       "source": "https://images.legaseriea.it/image/private/fl_attachment/prd/uregsxswxv7ddacwghha.pdf#page=3",
       "priority": 2,
       "featured": false
@@ -478,7 +450,7 @@
       "time": "17:00",
       "start": "2027-01-02T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -492,7 +464,7 @@
       "time": "17:00",
       "start": "2027-01-02T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -506,7 +478,7 @@
       "time": "17:00",
       "start": "2027-01-02T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -520,7 +492,7 @@
       "time": "17:00",
       "start": "2027-01-02T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -534,7 +506,7 @@
       "time": "17:15",
       "start": "2027-01-02T17:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-27",
+      "verified": "2026-12-29",
       "source": "https://www.laliga.com/es-US/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27",
       "priority": 2,
       "featured": false
@@ -562,7 +534,7 @@
       "time": "19:00",
       "start": "2027-01-02T19:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-27",
+      "verified": "2026-12-29",
       "source": "https://images.legaseriea.it/image/private/fl_attachment/prd/uregsxswxv7ddacwghha.pdf#page=3",
       "priority": 2,
       "featured": false
@@ -576,7 +548,7 @@
       "time": "19:30",
       "start": "2027-01-02T19:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-27",
+      "verified": "2026-12-29",
       "source": "https://www.laliga.com/es-US/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27",
       "priority": 2,
       "featured": false
@@ -590,7 +562,7 @@
       "time": "19:30",
       "start": "2027-01-02T19:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -604,7 +576,7 @@
       "time": "21:45",
       "start": "2027-01-02T21:45:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-27",
+      "verified": "2026-12-29",
       "source": "https://images.legaseriea.it/image/private/fl_attachment/prd/uregsxswxv7ddacwghha.pdf#page=3",
       "priority": 2,
       "featured": false
@@ -618,7 +590,7 @@
       "time": "22:00",
       "start": "2027-01-02T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-27",
+      "verified": "2026-12-29",
       "source": "https://www.laliga.com/es-US/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27",
       "priority": 2,
       "featured": false
@@ -702,7 +674,7 @@
       "time": "18:30",
       "start": "2027-01-03T18:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
       "featured": false
@@ -764,6 +736,34 @@
       "featured": false
     },
     {
+      "id": "serie-a-2027-01-03-inter-vs-sassuolo",
+      "title": "Inter vs Sassuolo",
+      "competition": "Serie A",
+      "sport": "Football",
+      "date": "2027-01-03",
+      "time": "13:30",
+      "start": "2027-01-03T13:30:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://images.legaseriea.it/image/private/fl_attachment/prd/uregsxswxv7ddacwghha.pdf#page=3",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "la-liga-2027-01-03-villarreal-vs-sevilla",
+      "title": "Villarreal vs Sevilla",
+      "competition": "La Liga",
+      "sport": "Football",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "start": "2027-01-03T15:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27",
+      "priority": 2,
+      "featured": false
+    },
+    {
       "id": "ligue-1-2027-01-03-le-mans-vs-lyon",
       "title": "Le Mans vs Lyon",
       "competition": "Ligue 1",
@@ -786,8 +786,50 @@
       "time": "16:00",
       "start": "2027-01-03T16:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-28",
+      "verified": "2026-12-29",
       "source": "https://www.premierleague.com/en/news/4713230",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "serie-a-2027-01-03-como-vs-lecce",
+      "title": "Como vs Lecce",
+      "competition": "Serie A",
+      "sport": "Football",
+      "date": "2027-01-03",
+      "time": "16:00",
+      "start": "2027-01-03T16:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://images.legaseriea.it/image/private/fl_attachment/prd/uregsxswxv7ddacwghha.pdf#page=3",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "serie-a-2027-01-03-udinese-vs-atalanta",
+      "title": "Udinese vs Atalanta",
+      "competition": "Serie A",
+      "sport": "Football",
+      "date": "2027-01-03",
+      "time": "16:00",
+      "start": "2027-01-03T16:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://images.legaseriea.it/image/private/fl_attachment/prd/uregsxswxv7ddacwghha.pdf#page=3",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "la-liga-2027-01-03-real-madrid-vs-getafe",
+      "title": "Real Madrid vs Getafe",
+      "competition": "La Liga",
+      "sport": "Football",
+      "date": "2027-01-03",
+      "time": "17:15",
+      "start": "2027-01-03T17:15:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27",
       "priority": 2,
       "featured": false
     },
@@ -806,6 +848,48 @@
       "featured": false
     },
     {
+      "id": "serie-a-2027-01-03-parma-vs-napoli",
+      "title": "Parma vs Napoli",
+      "competition": "Serie A",
+      "sport": "Football",
+      "date": "2027-01-03",
+      "time": "19:00",
+      "start": "2027-01-03T19:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://images.legaseriea.it/image/private/fl_attachment/prd/uregsxswxv7ddacwghha.pdf#page=3",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "la-liga-2027-01-03-malaga-vs-elche",
+      "title": "Malaga vs Elche",
+      "competition": "La Liga",
+      "sport": "Football",
+      "date": "2027-01-03",
+      "time": "19:30",
+      "start": "2027-01-03T19:30:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "la-liga-2027-01-03-racing-santander-vs-athletic-club",
+      "title": "Racing Santander vs Athletic Club",
+      "competition": "La Liga",
+      "sport": "Football",
+      "date": "2027-01-03",
+      "time": "19:30",
+      "start": "2027-01-03T19:30:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27",
+      "priority": 2,
+      "featured": false
+    },
+    {
       "id": "ligue-1-2027-01-03-lens-vs-paris-saint-germain",
       "title": "Lens vs Paris Saint-Germain",
       "competition": "Ligue 1",
@@ -816,6 +900,104 @@
       "screening": "unconfirmed",
       "verified": "2026-12-28",
       "source": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "serie-a-2027-01-03-bologna-vs-juventus",
+      "title": "Bologna vs Juventus",
+      "competition": "Serie A",
+      "sport": "Football",
+      "date": "2027-01-03",
+      "time": "21:45",
+      "start": "2027-01-03T21:45:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://images.legaseriea.it/image/private/fl_attachment/prd/uregsxswxv7ddacwghha.pdf#page=3",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "la-liga-2027-01-03-celta-vs-deportivo",
+      "title": "Celta vs Deportivo",
+      "competition": "La Liga",
+      "sport": "Football",
+      "date": "2027-01-03",
+      "time": "22:00",
+      "start": "2027-01-03T22:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "united-cup-2027-01-04-czechia-vs-hungary",
+      "title": "Czechia vs Hungary",
+      "competition": "United Cup",
+      "sport": "Tennis",
+      "date": "2027-01-04",
+      "time": "01:30",
+      "start": "2027-01-04T01:30:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://www.unitedcup.com/en/scores/schedule?day=4",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "united-cup-2027-01-04-poland-vs-germany",
+      "title": "Poland vs Germany",
+      "competition": "United Cup",
+      "sport": "Tennis",
+      "date": "2027-01-04",
+      "time": "04:00",
+      "start": "2027-01-04T04:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://www.unitedcup.com/en/scores/schedule?day=4",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "united-cup-2027-01-04-spain-vs-argentina",
+      "title": "Spain vs Argentina",
+      "competition": "United Cup",
+      "sport": "Tennis",
+      "date": "2027-01-04",
+      "time": "08:30",
+      "start": "2027-01-04T08:30:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://www.unitedcup.com/en/scores/schedule?day=4",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "united-cup-2027-01-04-usa-vs-croatia",
+      "title": "USA vs Croatia",
+      "competition": "United Cup",
+      "sport": "Tennis",
+      "date": "2027-01-04",
+      "time": "11:00",
+      "start": "2027-01-04T11:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://www.unitedcup.com/en/scores/schedule?day=4",
+      "priority": 2,
+      "featured": false
+    },
+    {
+      "id": "la-liga-2027-01-04-real-betis-vs-deportivo-alaves",
+      "title": "Real Betis vs Deportivo Alaves",
+      "competition": "La Liga",
+      "sport": "Football",
+      "date": "2027-01-04",
+      "time": "22:00",
+      "start": "2027-01-04T22:00:00+02:00",
+      "screening": "unconfirmed",
+      "verified": "2026-12-29",
+      "source": "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27",
       "priority": 2,
       "featured": false
     }
