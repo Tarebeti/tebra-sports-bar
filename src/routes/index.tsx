@@ -210,12 +210,33 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
+function NewYearGreeting() {
+  const [visible, setVisible] = useState(false);
+  useEffect(() => {
+    const end = Date.parse("2027-01-08T00:00:00+02:00");
+    const remaining = end - Date.now();
+    if (remaining <= 0) return;
+    setVisible(true);
+    const timer = window.setTimeout(() => setVisible(false), remaining);
+    return () => window.clearTimeout(timer);
+  }, []);
+  if (!visible) return null;
+  return (
+    <section aria-label="Happy New Year from TEBRA" style={{ background: "#050505", padding: "20px 12px" }}>
+      <img src="/tebra-new-year-2027.svg" width={550} height={978}
+        style={{ display: "block", width: "100%", maxWidth: 430, height: "auto", margin: "0 auto" }}
+        alt="Happy New Year! To all our guests and friends, thank you for making TEBRA feel like home. May the year ahead bring you good health, joy and time with the people you love. See you in 2027!" />
+    </section>
+  );
+}
+
 function Home() {
   return (
     <div className="tebra-home min-h-screen bg-background text-ivory [&_section[id]]:scroll-mt-20 [&_h1]:font-sans [&_h2]:font-sans [&_h3]:font-sans [&_h1]:font-semibold [&_h2]:font-semibold [&_h3]:font-semibold [&_h2]:tracking-tight">
       <Header />
       <main id="top">
         <HomeLiveSports fixtures={VERIFIED_SPORTS_PROGRAMME} requestUrl={whatsappUrl} />
+        <NewYearGreeting />
         <FacadePhoto />
         <LoungeStory />
         <Reviews />
