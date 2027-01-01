@@ -1,7 +1,7 @@
 {
   "timezone": "Europe/Athens",
-  "checked": "2026-12-31",
-  "coverageThrough": "2027-01-06",
+  "checked": "2027-01-01",
+  "coverageThrough": "2027-01-07",
   "replacesCompetitions": [
     "Premier League",
     "Bundesliga",
@@ -36,32 +36,18 @@
   ],
   "events": [
     {
-      "id": "nba-2026-12-31-utah-jazz-vs-new-york-knicks",
-      "title": "Utah Jazz vs New York Knicks",
-      "competition": "NBA",
-      "sport": "Basketball",
-      "date": "2026-12-31",
-      "time": "04:00",
-      "start": "2026-12-31T04:00:00+02:00",
+      "id": "premier-league-2027-01-01-leeds-united-vs-everton",
+      "title": "Leeds United vs Everton",
+      "competition": "Premier League",
+      "sport": "Football",
+      "date": "2027-01-01",
+      "time": "22:00",
+      "start": "2027-01-01T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-26",
-      "source": "https://www.nba.com/game/nyk-vs-uta-0022600475",
-      "priority": 2,
-      "featured": false
-    },
-    {
-      "id": "boxing-2026-12-31-u-next-new-years-eve",
-      "title": "U-NEXT Boxing New Year’s Eve: Kazuto Ioka vs Reymart Gaballo (card start)",
-      "competition": "Boxing",
-      "sport": "Fight",
-      "date": "2026-12-31",
-      "time": "07:00",
-      "start": "2026-12-31T07:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-27",
-      "source": "https://www.youtube.com/watch?v=vI_M4_K3MrY",
-      "priority": 5,
-      "featured": false
+      "verified": "2027-01-01",
+      "source": "https://www.premierleague.com/en/news/4713230",
+      "priority": 0,
+      "featured": true
     },
     {
       "id": "united-cup-2027-01-01-croatia-vs-kazakhstan",
@@ -92,20 +78,6 @@
       "featured": false
     },
     {
-      "id": "premier-league-2027-01-01-leeds-united-vs-everton",
-      "title": "Leeds United vs Everton",
-      "competition": "Premier League",
-      "sport": "Football",
-      "date": "2027-01-01",
-      "time": "22:00",
-      "start": "2027-01-01T22:00:00+02:00",
-      "screening": "unconfirmed",
-      "verified": "2026-12-31",
-      "source": "https://www.premierleague.com/en/news/4713230",
-      "priority": 2,
-      "featured": false
-    },
-    {
       "id": "premier-league-2027-01-02-brighton-vs-manchester-united",
       "title": "Brighton vs Manchester United",
       "competition": "Premier League",
@@ -114,7 +86,7 @@
       "time": "14:30",
       "start": "2027-01-02T14:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
       "featured": true
@@ -128,7 +100,7 @@
       "time": "17:00",
       "start": "2027-01-02T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
       "featured": true
@@ -254,7 +226,7 @@
       "time": "17:00",
       "start": "2027-01-02T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -268,7 +240,7 @@
       "time": "17:00",
       "start": "2027-01-02T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -282,7 +254,7 @@
       "time": "17:00",
       "start": "2027-01-02T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -296,7 +268,7 @@
       "time": "17:00",
       "start": "2027-01-02T17:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -366,7 +338,7 @@
       "time": "19:30",
       "start": "2027-01-02T19:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -478,10 +450,10 @@
       "time": "18:30",
       "start": "2027-01-03T18:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
-      "featured": true
+      "featured": false
     },
     {
       "id": "united-cup-2027-01-03-belgium-vs-argentina",
@@ -590,7 +562,7 @@
       "time": "16:00",
       "start": "2027-01-03T16:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -856,7 +828,7 @@
       "time": "21:30",
       "start": "2027-01-05T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -870,7 +842,7 @@
       "time": "21:30",
       "start": "2027-01-05T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -884,7 +856,7 @@
       "time": "21:30",
       "start": "2027-01-05T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -898,7 +870,7 @@
       "time": "21:30",
       "start": "2027-01-05T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -912,7 +884,7 @@
       "time": "22:15",
       "start": "2027-01-05T22:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 2,
       "featured": false
@@ -926,7 +898,7 @@
       "time": "21:30",
       "start": "2027-01-06T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
       "featured": false
@@ -940,7 +912,7 @@
       "time": "21:30",
       "start": "2027-01-06T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
       "featured": false
@@ -954,7 +926,7 @@
       "time": "21:30",
       "start": "2027-01-06T21:30:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
       "featured": false
@@ -968,7 +940,7 @@
       "time": "22:15",
       "start": "2027-01-06T22:15:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
       "featured": false
@@ -982,7 +954,7 @@
       "time": "22:00",
       "start": "2027-01-07T22:00:00+02:00",
       "screening": "unconfirmed",
-      "verified": "2026-12-31",
+      "verified": "2027-01-01",
       "source": "https://www.premierleague.com/en/news/4713230",
       "priority": 1,
       "featured": false
